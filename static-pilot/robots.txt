@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://readreviewfirst.com/sitemap.xml
