@@ -1,11 +1,12 @@
 name: Package evidence pilot
 on:
   push:
-    branches: [static-evidence-pilot]
+    branches: [master, static-evidence-pilot]
     paths:
       - 'static-pilot/**'
       - 'scripts/package_static_pilot.py'
       - '.github/workflows/package-evidence-pilot.yml'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
