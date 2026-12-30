@@ -1,0 +1,155 @@
+{
+  "site": "https://readreviewfirst.com",
+  "editorialMethod": "https://readreviewfirst.com/methodology/",
+  "checkedOn": "2026-12-30",
+  "researchType": "manufacturer_documentation_not_hands_on",
+  "affiliateLinksActive": false,
+  "articles": [
+    {
+      "url": "https://readreviewfirst.com/guides/redmi-watch-6-offline-music/",
+      "title": "Can Redmi Watch 6 play music without your phone?",
+      "answer": "Yes, if you use Android to transfer your own compatible audio files first. The regular Redmi Watch 6 supports local music playback with Bluetooth earphones. Xiaomi does not document iPhone music imports.",
+      "claims": [
+        {
+          "question": "Local music after leaving the phone at home",
+          "answer": "Documented; Android setup required",
+          "status": "documented",
+          "sources": [
+            "https://www.mi.com/global/support/faq/details/KA-694585/",
+            "https://www.mi.com/global/product/redmi-watch-6/"
+          ]
+        },
+        {
+          "question": "Importing music from an iPhone",
+          "answer": "Not supported",
+          "status": "documented",
+          "sources": [
+            "https://www.mi.com/global/support/faq/details/KA-694585/"
+          ]
+        },
+        {
+          "question": "Supported file formats",
+          "answer": "MP3 (including MP2); WAV (16-, 24- and 32-bit)",
+          "status": "documented",
+          "sources": [
+            "https://www.mi.com/global/support/faq/details/KA-700441/"
+          ]
+        },
+        {
+          "question": "Listen through Bluetooth earphones",
+          "answer": "Documented",
+          "status": "documented",
+          "sources": [
+            "https://www.mi.com/global/product/redmi-watch-6/",
+            "https://www.mi.com/uk/support/faq/details/KA-700690/"
+          ]
+        },
+        {
+          "question": "Spotify / streaming-service downloads",
+          "answer": "Not established by these sources",
+          "status": "not_established",
+          "sources": []
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-694585/",
+          "label": "Xiaomi Global: REDMI Watch 6 FAQ",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-700441/",
+          "label": "Xiaomi Global: Music upload troubleshooting",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://www.mi.com/global/product/redmi-watch-6/",
+          "label": "Xiaomi Global: REDMI Watch 6 product specifications",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://www.mi.com/uk/support/faq/details/KA-700690/",
+          "label": "Xiaomi UK: Bluetooth earphone connection guide",
+          "checkedOn": "2026-12-30"
+        }
+      ],
+      "officialLink": "https://www.mi.com/global/product/redmi-watch-6/"
+    },
+    {
+      "url": "https://readreviewfirst.com/guides/frameo-digital-photo-frame-subscription/",
+      "title": "Do you need a subscription for a Frameo digital photo frame?",
+      "answer": "No, not for ordinary sharing. Frameo's free plan lets you send photos and connect to multiple frames. Paid subscriptions add larger batches, cloud backup and remote extras; particular calendar features depend on the plan.",
+      "claims": [
+        {
+          "question": "Photos per send",
+          "answer": "Free: 10; Plus and Premium: 100",
+          "status": "documented",
+          "sources": [
+            "https://support.frameo.com/hc/en-us/articles/36477737530770--Manage-your-Frameo-Subscription"
+          ]
+        },
+        {
+          "question": "Connected frames",
+          "answer": "Unlimited on all three plans",
+          "status": "documented",
+          "sources": [
+            "https://support.frameo.com/hc/en-us/articles/36477737530770--Manage-your-Frameo-Subscription"
+          ]
+        },
+        {
+          "question": "Video length",
+          "answer": "Free: 15 seconds; Plus and Premium: 2 minutes",
+          "status": "documented",
+          "sources": [
+            "https://support.frameo.com/hc/en-us/articles/36477737530770--Manage-your-Frameo-Subscription"
+          ]
+        },
+        {
+          "question": "Backup",
+          "answer": "SD card backup documented; paid cloud backup is additional",
+          "status": "documented",
+          "sources": [
+            "https://www.frameo.com/subscriptions/",
+            "https://support.frameo.com/hc/en-us/articles/360021672160--How-to-Make-a-Backup-of-a-Frame"
+          ]
+        },
+        {
+          "question": "Calendar",
+          "answer": "Premium adds unlimited calendar synchronization and expanded calendar features",
+          "status": "documented",
+          "sources": [
+            "https://support.frameo.com/hc/en-us/articles/35883362604818--Frameo-Premium"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://support.frameo.com/hc/en-us/articles/36477737530770--Manage-your-Frameo-Subscription",
+          "label": "Frameo: Compare and manage subscription plans",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://www.frameo.com/subscriptions/",
+          "label": "Frameo: Plus and Premium",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://support.frameo.com/hc/en-us/articles/360021672160--How-to-Make-a-Backup-of-a-Frame",
+          "label": "Frameo: Back up a frame to SD card",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://support.frameo.com/hc/en-us/articles/360021704639--How-to-Send-Photos-From-Smartphone-to-Frame",
+          "label": "Frameo: Send photos from phone to frame",
+          "checkedOn": "2026-12-30"
+        },
+        {
+          "url": "https://support.frameo.com/hc/en-us/articles/35883362604818--Frameo-Premium",
+          "label": "Frameo: Frameo Premium",
+          "checkedOn": "2026-12-30"
+        }
+      ],
+      "officialLink": "https://www.frameo.com/subscriptions/"
+    }
+  ]
+}
