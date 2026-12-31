@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parents[1] / "static-pilot"
 BASE = "https://readreviewfirst.com"
 PAGES = {"/": "index.html", "/methodology/": "methodology/index.html",
          "/guides/redmi-watch-6-offline-music/": "guides/redmi-watch-6-offline-music/index.html",
-         "/guides/frameo-digital-photo-frame-subscription/": "guides/frameo-digital-photo-frame-subscription/index.html"}
+         "/guides/frameo-digital-photo-frame-subscription/": "guides/frameo-digital-photo-frame-subscription/index.html",
+         "/guides/custom-temporary-tattoo-duration/": "guides/custom-temporary-tattoo-duration/index.html"}
 EXPECTED = set(PAGES.values()) | {"assets/site.css", "evidence.json", "robots.txt", "sitemap.xml"}
 
 class Page(HTMLParser):
@@ -69,7 +70,8 @@ def main():
                 assert u.scheme == "https" and u.hostname, (route, href)
     e = json.loads((ROOT / "evidence.json").read_text())
     assert e["affiliateLinksActive"] is False
-    assert len(e["articles"]) == 2
+    assert len(e["articles"]) == len(PAGES) - 2
+    assert {a["url"] for a in e["articles"]} == {BASE + r for r in PAGES if r.startswith("/guides/")}
     for article in e["articles"]:
         allowed = {s["url"] for s in article["sources"]}
         assert all(set(c["sources"]) <= allowed for c in article["claims"])
@@ -85,6 +87,6 @@ def main():
             z.write(ROOT / rel, rel)
     with zipfile.ZipFile(release) as z:
         assert set(z.namelist()) == EXPECTED and z.testzip() is None
-    print("Validated four HTML pages, internal links, metadata, evidence and ZIP:", release)
+    print(f"Validated {len(PAGES)} HTML pages, internal links, metadata, evidence and ZIP:", release)
 if __name__ == "__main__":
     main()
