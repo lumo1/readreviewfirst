@@ -6,6 +6,12 @@ on:
       - 'static-pilot/**'
       - 'scripts/package_static_pilot.py'
       - '.github/workflows/package-evidence-pilot.yml'
+  pull_request:
+    branches: [master]
+    paths:
+      - 'static-pilot/**'
+      - 'scripts/package_static_pilot.py'
+      - '.github/workflows/package-evidence-pilot.yml'
   workflow_dispatch:
 permissions:
   contents: read

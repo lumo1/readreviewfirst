@@ -1,7 +1,7 @@
 {
   "site": "https://readreviewfirst.com",
   "editorialMethod": "https://readreviewfirst.com/methodology/",
-  "checkedOn": "2026-12-30",
+  "checkedOn": "2026-12-31",
   "researchType": "manufacturer_documentation_not_hands_on",
   "affiliateLinksActive": false,
   "articles": [
@@ -150,6 +150,94 @@
         }
       ],
       "officialLink": "https://www.frameo.com/subscriptions/"
+    },
+    {
+      "url": "https://readreviewfirst.com/guides/custom-temporary-tattoo-duration/",
+      "title": "How long do custom temporary tattoos last?",
+      "answer": "It depends on the type. Supplier documentation ranges from one or two days for some transfers to approximately one or two weeks for longer-lasting skin-stain products. These are advertised ranges, not independently measured results.",
+      "claims": [
+        {
+          "question": "Inkbond transfer",
+          "answer": "Supplier states 1–2 days",
+          "status": "documented",
+          "sources": [
+            "https://help.ink-bond.com/article/8-tattoo-longevity"
+          ]
+        },
+        {
+          "question": "InkBound UK water transfer",
+          "answer": "Supplier states 2–10 days; placement and care affect wear",
+          "status": "documented",
+          "sources": [
+            "https://www.inkbound.co.uk/",
+            "https://www.inkbound.co.uk/howlongdotheylast"
+          ]
+        },
+        {
+          "question": "Momentary Ink temporary category",
+          "answer": "Supplier advertises up to 3–5 days",
+          "status": "documented",
+          "sources": [
+            "https://momentaryink.com/"
+          ]
+        },
+        {
+          "question": "Momentary Ink semi-permanent category",
+          "answer": "Supplier advertises up to 1–2 weeks; custom upload is a separate product listing, so check exact format",
+          "status": "documented",
+          "sources": [
+            "https://momentaryink.com/",
+            "https://momentaryink.com/products/custom-temporary-tattoo-upload-your-own-design"
+          ]
+        },
+        {
+          "question": "Independent wear tests or product ranking",
+          "answer": "Not established; no wear tests were performed",
+          "status": "not_established",
+          "sources": []
+        },
+        {
+          "question": "Skin reactions and black henna",
+          "answer": "FDA reports reactions to some decal tattoos and warns about black henna containing PPD",
+          "status": "documented",
+          "sources": [
+            "https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.inkbound.co.uk/",
+          "label": "InkBound UK: Custom water-transfer tattoos and wear time",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "url": "https://momentaryink.com/",
+          "label": "Momentary Ink: Temporary and semi-permanent tattoo categories",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "url": "https://momentaryink.com/products/custom-temporary-tattoo-upload-your-own-design",
+          "label": "Momentary Ink: Custom design ordering",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "url": "https://help.ink-bond.com/article/8-tattoo-longevity",
+          "label": "Inkbond: Tattoo longevity",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "url": "https://www.fda.gov/cosmetics/cosmetic-products/temporary-tattoos-hennamehndi-and-black-henna-fact-sheet",
+          "label": "US FDA: Temporary tattoos, henna and black henna",
+          "checkedOn": "2026-12-31"
+        },
+        {
+          "url": "https://www.inkbound.co.uk/howlongdotheylast",
+          "label": "InkBound UK: Wear time and placement",
+          "checkedOn": "2026-12-31"
+        }
+      ],
+      "officialLink": "https://www.inkbound.co.uk/"
     }
   ]
 }
